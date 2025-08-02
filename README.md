@@ -41,15 +41,15 @@ A robust full stack task management application featuring a **React frontend**, 
 
 ### 1. Clone the Repository:
 
-    ```bash
-        git clone https://github.com/onkaryemul/Full-stack-Task-Management-App-Dockerized.git
-    ```
+      ```bash
+         git clone https://github.com/onkaryemul/Full-stack-Task-Management-App-Dockerized.git
+      ```
 
 ### 2. Move to the project directory:
 
-    ```bash
-        cd Full-stack-Task-Management-App-Dockerized
-    ```
+      ```bash
+         cd Full-stack-Task-Management-App-Dockerized
+      ```
 
 ### 3. Configure Environment (Optional):
 
@@ -60,9 +60,9 @@ A robust full stack task management application featuring a **React frontend**, 
 
 ### 4. Run the Application
 
-    ```bash
-       docker compose up --build -d
-    ```
+      ```bash
+         docker compose up --build -d
+      ```
  
 ### 5. Access the App:
 
@@ -74,9 +74,9 @@ A robust full stack task management application featuring a **React frontend**, 
 
 ### 6. Stop the Application
 
-    ```bash
-       docker compose down
-    ```
+      ```bash
+         docker compose down
+      ```
 ---
 
 ## 🤝 Contributing:
